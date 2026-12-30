@@ -1,0 +1,14 @@
+# Datasets, archives & large cached files
+data/
+*.zip
+*.wav
+wavlm_embeddings.npz
+ser_model.keras
+
+# Python & IDE
+__pycache__/
+*.pyc
+.venv/
+venv/
+.gradio/
+.vscode/
