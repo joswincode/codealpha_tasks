@@ -34,3 +34,20 @@ python src/app.py
 
 # 3. Retrain from scratch (requires RAVDESS Speech in data/RAVDESS/)
 python src/train_wavlm.py
+
+## Repository Layout
+```text
+task2_speech_emotion/
+├── src/
+│   ├── features.py
+│   ├── train.py
+│   ├── predict.py
+│   ├── train_wavlm.py
+│   ├── predict_wavlm.py
+│   └── app.py
+├── outputs/
+│   ├── wavlm_head.pt
+│   ├── label_classes.json
+│   └── confusion_matrix_wavlm_ravdess_only.png
+├── requirements.txt
+└── README.md

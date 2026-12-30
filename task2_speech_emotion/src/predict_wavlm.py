@@ -30,8 +30,10 @@ class WavLMEmotionPredictor:
         ckpt = torch.load(ckpt_path, map_location=self.device, weights_only=True)
 
         self.class_names = ckpt["class_names"]
-        self.scaler_mean = ckpt["scaler_mean"]
-        self.scaler_scale = ckpt["scaler_scale"]
+        mean = ckpt["scaler_mean"]
+        scale = ckpt["scaler_scale"]
+        self.scaler_mean = mean.detach().cpu().numpy() if hasattr(mean, "detach") else np.asarray(mean, dtype=np.float32)
+        self.scaler_scale = scale.detach().cpu().numpy() if hasattr(scale, "detach") else np.asarray(scale, dtype=np.float32)
 
         self.feature_extractor = AutoFeatureExtractor.from_pretrained(ckpt["model_name"])
         self.backbone = AutoModel.from_pretrained(ckpt["model_name"]).to(self.device).eval()
