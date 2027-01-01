@@ -29,3 +29,15 @@ python src/eval_pages.py
 
 # Local Gradio web app (Upload, Webcam, Sketchpad Canvas)
 python src/app.py
+
+
+
+## Demo Screenshots
+
+### Multi-Line Ruled Notebook OCR (Gradio UI & Word Boxes)
+![Notebook UI](assets/demo_notebook_ui.png)
+![Notebook Boxes](assets/demo_notebook_boxes.png)
+
+### Handwritten Ink & Dictionary Correction
+![Raw Format](assets/demo_raw_format.png)
+![Excel vs PBI](assets/demo_excel_pbi.png)
