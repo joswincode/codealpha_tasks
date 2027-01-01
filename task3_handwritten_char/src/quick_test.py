@@ -5,9 +5,8 @@ from pathlib import Path
 
 import cv2
 
-from page_ocr import HAS_WORDFREQ, load_any_ocr_model, run_page_ocr
 
-from page_ocr import load_any_ocr_model
+from page_ocr import HAS_WORDFREQ, load_any_ocr_model
 from page_ocr_v2 import run_page_ocr
 
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
