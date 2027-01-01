@@ -1,5 +1,12 @@
 # Task 3: Handwritten Character & Page OCR (CRNNv3)
 
+# Task 3: Handwritten Character & Page OCR (`CRNNv3`)
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit%20App-6366F1?style=for-the-badge&logo=streamlit&logoColor=white)](https://scriptlens-ocr.streamlit.app)
+[![Model Weights](https://img.shields.io/badge/Weights-v3--weights%20Release-10B981?style=for-the-badge&logo=github)](https://github.com/joswincode/codealpha_tasks/releases/tag/v3-weights)
+
+> **Try it live in your browser:** [https://scriptlens-ocr.streamlit.app](https://scriptlens-ocr.streamlit.app) *(Upload a notebook photo, use your camera, or write on the Blank Slate canvas — hosted on free CPU tier, so click "Wake up app" if asleep).*
+
 End-to-end handwriting OCR system built from scratch in PyTorch and OpenCV, featuring a **CRNNv3** word recognizer, a component-based multi-line page segmentation engine (`line_grouping.py` + `page_ocr_v2.py`), a 2-stage offline dictionary rescorer, a batch drop-folder tester, and a local Gradio web app (Upload, Webcam, and Sketchpad Canvas).
 
 ## Model & Benchmarks
@@ -34,6 +41,12 @@ python src/page_ocr_v2.py --image path/to/page.jpg --save-vis outputs/page_vis.p
 python src/eval_pages.py
 
 # 4. Local Gradio web app (Upload, Webcam, Sketchpad Canvas)
+python src/app.py
+
+# Live Streamlit web app (auto-downloads crnn_model_v3.pt from GitHub Releases)
+streamlit run streamlit_app.py
+
+# Local Gradio web app (Upload, Webcam, Sketchpad Canvas)
 python src/app.py
 ```
 
