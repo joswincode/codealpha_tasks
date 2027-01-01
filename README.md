@@ -1,13 +1,13 @@
 # CodeAlpha Machine Learning Internship (`codealpha_tasks`)
 
-Machine learning projects completed for the **CodeAlpha Machine Learning Internship**, organized with task-level source code, environment specs, evaluation artifacts, and documentation.
+Machine learning projects completed for the **CodeAlpha Machine Learning Internship**, organized with task-level source code, environment specs, evaluation artifacts, and interactive local Gradio demos.
 
 ## Tasks Overview
 
 | Task | Folder | Summary | Status |
 | :--- | :--- | :--- | :--- |
-| **Task 2** | `task2_speech_emotion/` | Speech Emotion Recognition pipeline & documentation | Completed |
-| **Task 3** | `task3_handwritten_char/` | From-scratch **CRNNv3** handwriting OCR (`6.08%` EMA Val CER, `80.22%` Word Acc, `5.88%` IAM CER), OpenCV lined-page OCR (`page_ocr.py`), `quick_test.py`, `eval_pages.py`, and Gradio web app (`app.py`) | Completed |
+| **Task 2** | [`task2_speech_emotion/`](task2_speech_emotion/) | 7-class Speech Emotion Recognition using frozen **WavLM-Base+** embeddings + PyTorch MLP head (`77.7% ± 6.0%` strict 6-fold unseen-speaker accuracy, `0.770` Macro F1), CLI predictor, and Gradio web app | Completed |
+| **Task 3** | [`task3_handwritten_char/`](task3_handwritten_char/) | From-scratch **CRNNv3** handwriting OCR (`6.08%` EMA Val CER, `80.22%` Word Acc, `5.88%` IAM CER), component-based multi-line page engine (`line_grouping.py` + `page_ocr_v2.py`, `5.08%` real-page notebook CER), `eval_pages.py`, `quick_test.py`, and Gradio web app | Completed |
 
 ## Repository Structure
 
@@ -30,8 +30,26 @@ codealpha_tasks/
 │   ├── requirements.txt
 │   └── README.md
 └── task3_handwritten_char/
+    ├── assets/
+    │   ├── demo_notebook_ui.png
+    │   ├── demo_notebook_boxes.png
+    │   ├── demo_raw_format.png
+    │   └── demo_excel_pbi.png
     ├── src/
-    │   └── train.py
-    ├── outputs/
+    │   ├── model_v3.py
+    │   ├── dataset_v3.py
+    │   ├── train_v3.py
+    │   ├── line_grouping.py
+    │   ├── page_ocr_v2.py
+    │   ├── page_ocr.py
+    │   ├── eval_pages.py
+    │   ├── eval_v3_decoding.py
+    │   ├── quick_test.py
+    │   ├── app.py
+    │   ├── build_super_manifest.py
+    │   ├── prepare_gnhk.py
+    │   ├── model.py
+    │   └── dataset.py
     ├── requirements.txt
     └── README.md
+```
