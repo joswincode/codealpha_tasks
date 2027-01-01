@@ -4,10 +4,10 @@ Machine learning projects completed for the **CodeAlpha Machine Learning Interns
 
 ## Tasks Overview
 
-| Task | Folder | Approach | Validation / Split | Status & Key Results |
-| :--- | :--- | :--- | :--- | :--- |
-| **Task 2: Emotion Recognition from Speech** | `task2_speech_emotion/` | Frozen **WavLM-Base+** embeddings + PyTorch MLP head (benchmarked against MFCC `Conv1D` + `BiLSTM` baselines) | Strict 6-fold actor-disjoint CV (RAVDESS Speech, 24 actors, 1,440 clips, 7 classes) | **77.7% ± 6.0% accuracy** (`0.770 ± 0.060` Macro F1); `outputs/wavlm_head.pt` + Gradio demo |
-| **Task 3: Handwritten Character Recognition** | `task3_handwritten_char/` | PyTorch 2D CNN with handwriting-safe affine augmentation (no flips), upright transpose fix, and `1–26` → `0–25` label shift | Stratified train/val split with held-out EMNIST Letters test set (20,800 images, A–Z) | Planned / ready to train (`src/train.py`, `outputs/emnist_cnn.pt`) |
+| Task | Folder | Summary | Status |
+| :--- | :--- | :--- | :--- |
+| **Task 2** | `task2_speech_emotion/` | Speech Emotion Recognition pipeline & documentation | Completed |
+| **Task 3** | `task3_handwritten_char/` | From-scratch **CRNNv3** handwriting OCR (`6.08%` EMA Val CER, `80.22%` Word Acc, `5.88%` IAM CER), OpenCV lined-page OCR (`page_ocr.py`), `quick_test.py`, `eval_pages.py`, and Gradio web app (`app.py`) | Completed |
 
 ## Repository Structure
 

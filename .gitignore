@@ -12,3 +12,14 @@ __pycache__/
 venv/
 .gradio/
 .vscode/
+# Task 3 local test photos, scratch docs & large checkpoints
+task3_handwritten_char/test_drop/
+task3_handwritten_char/outputs/
+*.docx
+*.pt
+
+# Task 3 local test photos, scratch docs & large checkpoints
+task3_handwritten_char/test_drop/
+task3_handwritten_char/outputs/
+*.docx
+*.pt
